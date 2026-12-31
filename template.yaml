@@ -14,7 +14,7 @@ Resources:
     Properties:
       CodeUri: o365_healthstatus_lambda_app/
       Handler: app.lambda_handler
-      Runtime: python3.9
+      Runtime: python3.13
       ReservedConcurrentExecutions: 1
       Environment:
         Variables:
